@@ -1,0 +1,4 @@
+# Both scripts use the Python standard library only (Python 3.10+).
+# Inference is served locally by Ollama (https://ollama.com), installed separately,
+# with qwen2.5:3b-instruct, llama3.2:3b-instruct and gemma2:2b-instruct,
+# each at fp16, q8_0 and q4_K_M.
