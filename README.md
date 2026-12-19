@@ -47,6 +47,5 @@ Code: MIT. See `LICENSE`.
 
 - **Shaho Ismael Hassen**, Department of Chemical and Petrochemical Engineering, College of Engineering, Salahaddin University-Erbil, Erbil, Iraq · [0000-0002-6403-7748](https://orcid.org/0000-0002-6403-7748)
 - **Ekhlas Mohammed Noori**, Department of Software Engineering, College of Engineering, Salahaddin University-Erbil, Erbil, Iraq · [0009-0000-8998-3741](https://orcid.org/0009-0000-8998-3741)
-- **Ahmed Abdulfatah Abdlrazaq**, Directorate of Information Technology, Salahaddin University-Erbil, Erbil, Iraq · [0000-0002-3054-045X](https://orcid.org/0000-0002-3054-045X)
 
 Corresponding author: shaho.hassen@su.edu.krd
